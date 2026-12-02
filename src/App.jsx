@@ -6,25 +6,24 @@ import { useState, useRef } from "react"
 
 const mockData = [
   {
-    id: 0,
+    id: "brithday",
     isDone: false,
-    content: "React 공부하기",
+    content: "생일 파티",
     date: new Date().getTime()
   },
   {
-    id: 1,
+    id: "married",
     isDone: false,
-    content: "운동하기",
+    content: "결혼식",
     date: new Date().getTime()
   },
   {
-    id: 2,
+    id: "running",
     isDone: false,
-    content: "여행가기",
+    content: "러닝",
     date: new Date().getTime()
   }
 ]
-
 
 function App() {
 
